@@ -1,10 +1,10 @@
 /* =========================================================
    Ardy Petshop - Service Worker (PWA Offline & Cache)
    File: sw.js
-   Versi: v20 (Langsung 3 sub-filter: Dry Food, Wet Food Pouch, Wet Food Kaleng)
+   Versi: v26 (Lengkap: manfaat seluruh 18 merek Dry Food Kucing dari referensi web)
    ========================================================= */
 
-const CACHE_NAME = "ardy-petshop-pwa-v23";
+const CACHE_NAME = "ardy-petshop-pwa-v26";
 
 const ASSETS_TO_CACHE = [
   "./",
