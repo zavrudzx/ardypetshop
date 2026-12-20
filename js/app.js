@@ -15,7 +15,7 @@
   const state = {
     activePanel: "home",
     productCategory: "all",
-    productSubCategory: "dry-food",
+    productSubCategory: "all",
     productSearch: "",
     productPage: 1,
     blogCategory: "all",
